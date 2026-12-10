@@ -824,6 +824,8 @@ nav ul{
     height:45px;
 }
 
+}
+
 /* Fade Animation */
 
 .hidden{
@@ -887,5 +889,7 @@ transition:.4s;
 nav ul.show{
 
 transform:translateY(0);
+
+}
 
 }
